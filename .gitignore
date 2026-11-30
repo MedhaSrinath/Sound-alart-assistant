@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+$py.class
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment files
+.env
+.env.*
+
+# IDE / editor folders
+.idea/
+.vscode/
+
+# Data files (ignore large datasets and model checkpoints)
+ESC-50/audio/
+ESC-50/meta/
+*.pt
+results.json
+
+# Other generated files
+*.log
